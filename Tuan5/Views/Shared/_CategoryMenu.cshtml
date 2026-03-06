@@ -1,0 +1,26 @@
+﻿@using Tuan5.Data
+@inject AppDbContext _context
+
+<div class="list-group">
+
+    <h2>
+        <a asp-controller="Books" asp-action="Index" style="text-decoration:none;color:black;">
+            CHỦ ĐỀ
+        </a>
+    </h2>
+
+    @{
+        var categories = _context.Categories.ToList();
+    }
+
+    @foreach (var c in categories)
+    {
+        <a class="list-group-item list-group-item-action"
+           href="/Books/Category/@c.CategoryId">
+
+            @c.Name
+
+        </a>
+    }
+
+</div>

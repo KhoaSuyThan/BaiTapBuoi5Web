@@ -1,0 +1,24 @@
+﻿@model Tuan5.Models.Book
+
+<h2>Thêm sách</h2>
+
+<form method="post">
+
+    Tên sách <input asp-for="Title" /><br />
+
+    Tác giả <input asp-for="Author" /><br />
+
+    Giá <input asp-for="Price" /><br />
+
+    <select asp-for="CategoryId">
+
+        @foreach (var c in ViewBag.Categories)
+        {
+            <option value="@c.CategoryId">@c.Name</option>
+        }
+
+    </select>
+
+    <button type="submit">Lưu</button>
+
+</form>

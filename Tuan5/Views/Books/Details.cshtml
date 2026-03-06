@@ -1,0 +1,29 @@
+﻿@model Tuan5.Models.Book
+
+<div class="row">
+
+    <div class="col-md-4">
+
+        <img src="@Model.Image" width="300" height="450" class="img-fluid" />
+
+    </div>
+
+    <div class="col-md-8">
+
+        <h2>@Model.Title</h2>
+
+        <p><b>Tác giả:</b> @Model.Author</p>
+
+        <p><b>Thể loại:</b> @Model.Category.Name</p>
+
+        <h3 class="text-danger">
+            @Model.Price VNĐ
+        </h3>
+
+        <button class="btn btn-danger">
+            Mua ngay
+        </button>
+
+    </div>
+
+</div>

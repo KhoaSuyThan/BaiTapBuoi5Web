@@ -1,0 +1,40 @@
+﻿@model IEnumerable<Tuan5.Models.Book>
+
+<div class="row">
+
+    @foreach (var book in Model)
+    {
+        <div class="col-md-4 mb-4">
+
+            <div class="card">
+
+                <img src="@book.Image"
+                     class="card-img-top"
+                     style="aspect-ratio:3/4; object-fit:cover;">
+
+                <div class="card-body">
+
+                    <h5>@book.Title</h5>
+
+                    <p>Tác giả: @book.Author</p>
+
+                    <p class="text-danger">@book.Price VNĐ</p>
+
+                    <a class="btn btn-primary"
+                       href="/Books/Details/@book.BookId">
+                        Chi tiết
+                    </a>
+
+                    <a class="btn btn-danger"
+                       href="/Books/Delete/@book.BookId">
+                        Xóa
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    }
+
+</div>

@@ -1,0 +1,12 @@
+﻿@model dynamic
+
+<h2>Thống kê chủ đề</h2>
+
+<ul>
+
+    @foreach (var item in Model)
+    {
+        <li>@item.Name (@item.Count)</li>
+    }
+
+</ul>
